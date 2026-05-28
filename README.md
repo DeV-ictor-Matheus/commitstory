@@ -4,14 +4,15 @@
 
 ### Transforme seu histórico de commits em uma narrativa pública do seu crescimento como dev.
 
-[![CI](https://github.com/SEU_USUARIO/commitstory/actions/workflows/ci.yml/badge.svg)](https://github.com/SEU_USUARIO/commitstory/actions)
+[![CI](https://github.com/DeV-ictor-Matheus/commitstory/actions/workflows/ci.yml/badge.svg)](https://github.com/DeV-ictor-Matheus/commitstory/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)](https://nextjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)](https://www.typescriptlang.org/)
 
-**[Demo ao vivo](https://commitstory.dev)** · **[Reportar bug](https://github.com/SEU_USUARIO/commitstory/issues)** · **[Pedir feature](https://github.com/SEU_USUARIO/commitstory/issues)**
+**[Demo ao vivo](https://commitstory.dev)** · **[Reportar bug](https://github.com/DeV-ictor-Matheus/commitstory/issues)** · **[Pedir feature](https://github.com/DeV-ictor-Matheus/commitstory/issues)**
 
-![CommitStory preview](./docs/preview.png)
+<!-- TODO: adicionar preview quando tiver UI pronta -->
+<!-- ![CommitStory preview](./docs/preview.png) -->
 
 </div>
 
@@ -93,7 +94,7 @@ Auth é o lugar errado pra mostrar "eu sei fazer do zero". É lugar de errar fei
 ### 1. Clonar
 
 ```bash
-git clone https://github.com/SEU_USUARIO/commitstory.git
+git clone https://github.com/DeV-ictor-Matheus/commitstory.git
 cd commitstory
 ```
 
@@ -219,6 +220,6 @@ MIT. Veja [LICENSE](./LICENSE).
 
 <div align="center">
 
-*Construído em ~110 commits ao longo de 3 semanas. Cada um deles está [no histórico](https://github.com/SEU_USUARIO/commitstory/commits/main). Aproveite e cria seu CommitStory também.* 🚀
+*Construído em ~110 commits ao longo de 3 semanas. Cada um deles está [no histórico](https://github.com/DeV-ictor-Matheus/commitstory/commits/main). Aproveite e cria seu CommitStory também.* 🚀
 
 </div>
