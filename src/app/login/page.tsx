@@ -11,9 +11,12 @@ export default async function LoginPage() {
         <h1 className="text-2xl font-bold">
           Conectado como {session.user.name ?? session.user.email}
         </h1>
-        <p className="text-[var(--color-muted)]">
-          No próximo passo, vamos sincronizar seus commits. 🚧
-        </p>
+        <a
+          href="/me"
+          className="rounded-lg bg-[var(--color-accent-soft)] px-6 py-3 font-medium text-white transition hover:opacity-90"
+        >
+          Ver meu perfil →
+        </a>
         <form
           action={async () => {
             'use server';
